@@ -48,4 +48,20 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://focuslink.app/de/terms"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://focuslink.app/terms"/>
   </url>
+  <url>
+    <loc>https://focuslink.app/delete-account</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://focuslink.app/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://focuslink.app/de/konto-loeschen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://focuslink.app/delete-account"/>
+  </url>
+  <url>
+    <loc>https://focuslink.app/de/konto-loeschen</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://focuslink.app/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://focuslink.app/de/konto-loeschen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://focuslink.app/delete-account"/>
+  </url>
 </urlset>

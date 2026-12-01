@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FocusLink — Imprint</title>
+    <meta name="description" content="Legal notice (Impressum) for FocusLink.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://focuslink.app/imprint">
+    <link rel="alternate" hreflang="en" href="https://focuslink.app/imprint">
+    <link rel="alternate" hreflang="de" href="https://focuslink.app/de/impressum">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <style>
+            :root {
+                --bg: #ffffff;
+                --text: #1c1c1e;
+                --muted: #6e6e73;
+                --border: #e5e5ea;
+                --link: #0a63d1;
+                --surface: #f5f5f7;
+            }
+            @media (prefers-color-scheme: dark) {
+                :root {
+                    --bg: #000000;
+                    --text: #f2f2f7;
+                    --muted: #98989f;
+                    --border: #2c2c2e;
+                    --link: #4da3ff;
+                    --surface: #1c1c1e;
+                }
+            }
+            * { box-sizing: border-box; }
+            body {
+                margin: 0;
+                background: var(--bg);
+                color: var(--text);
+                font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+                -webkit-text-size-adjust: 100%;
+            }
+            main { max-width: 680px; margin: 0 auto; padding: 40px 20px 64px; }
+            h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+            h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+            p { margin: 0 0 12px; }
+            .updated { color: var(--muted); font-style: italic; margin-bottom: 24px; }
+            a { color: var(--link); }
+            footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.875rem; }
+        
+      /* EN / DE switch */
+      .lang-switch { float: right; display: inline-flex; margin-top: 10px; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; font-size: 0.8rem; font-weight: 600; }
+      .lang-switch a { padding: 4px 11px; color: var(--muted); text-decoration: none; }
+      .lang-switch a[aria-current] { background: var(--surface); color: var(--text); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="lang-switch" role="navigation" aria-label="Language / Sprache"><a href="/imprint" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/de/impressum" hreflang="de" lang="de" data-lang="de">DE</a></div>
+      <h1>Imprint</h1>
+      <p class="updated">Legal notice under § 5 of the German Digital Services Act (DDG). The German version is the binding one.</p>
+
+      <h2>Provider</h2>
+      <p>
+        Martin Lutaaya<br>
+        Thyssenstrasse 12<br>
+        13407 Berlin<br>
+        Germany
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:support@focuslink.app">support@focuslink.app</a><br>
+      </p>
+
+      <h2>Consumer dispute resolution</h2>
+      <p>
+        I am neither willing nor obliged to take part in dispute resolution proceedings before a
+        consumer arbitration board.
+      </p>
+
+      <footer>FocusLink · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a> · <a href="/delete-account">Delete account</a></footer>
+    </main>
+  <script>
+    (function () {
+      try {
+        if (!localStorage.getItem('fl-lang') && (navigator.languages || [navigator.language]).some(function (l) { return /^de\b/i.test(l); }))
+          location.replace('/de/impressum' + location.hash);
+      } catch (e) {}
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('.lang-switch a');
+        if (a) try { localStorage.setItem('fl-lang', a.getAttribute('data-lang')); } catch (err) {}
+      });
+    })(); 
+  </script>
+  </body>
+</html>

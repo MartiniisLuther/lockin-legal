@@ -1,8 +1,23 @@
-# Local working files — not part of the site
+# Only the site's source is tracked: the HTML pages, sitemap/robots, icons, the web images
+# and wrangler.jsonc. Everything below lives only on this Mac and is uploaded straight
+# from disk by `npx wrangler deploy` — keep the files, just not in git.
+
+# Large media — deployed from disk, too big for the repo
+public/videos/
+
+# Raw screenshots the web images (public/images/*.webp) were made from
+app_previews/
+
+# Local working files
 brag-output/
 
-# Wrangler local state / caches
+# Wrangler local state / caches, dependencies
 .wrangler/
+node_modules/
 
-# macOS
+# OS / editor clutter
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

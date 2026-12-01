@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FocusLink — Delete your account</title>
+    <meta name="description" content="How to delete your FocusLink account and data, in the app or by email.">
+    <link rel="canonical" href="https://focuslink.app/delete-account">
+    <link rel="alternate" hreflang="en" href="https://focuslink.app/delete-account">
+    <link rel="alternate" hreflang="de" href="https://focuslink.app/de/konto-loeschen">
+    <link rel="alternate" hreflang="x-default" href="https://focuslink.app/delete-account">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <style>
+            :root {
+                --bg: #ffffff;
+                --text: #1c1c1e;
+                --muted: #6e6e73;
+                --border: #e5e5ea;
+                --link: #0a63d1;
+                --surface: #f5f5f7;
+            }
+            @media (prefers-color-scheme: dark) {
+                :root {
+                    --bg: #000000;
+                    --text: #f2f2f7;
+                    --muted: #98989f;
+                    --border: #2c2c2e;
+                    --link: #4da3ff;
+                    --surface: #1c1c1e;
+                }
+            }
+            * { box-sizing: border-box; }
+            body {
+                margin: 0;
+                background: var(--bg);
+                color: var(--text);
+                font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+                -webkit-text-size-adjust: 100%;
+            }
+            main { max-width: 680px; margin: 0 auto; padding: 40px 20px 64px; }
+            h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+            h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+            p { margin: 0 0 12px; }
+            .updated { color: var(--muted); font-style: italic; margin-bottom: 24px; }
+            a { color: var(--link); }
+            footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.875rem; }
+        
+      /* EN / DE switch */
+      .lang-switch { float: right; display: inline-flex; margin-top: 10px; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; font-size: 0.8rem; font-weight: 600; }
+      .lang-switch a { padding: 4px 11px; color: var(--muted); text-decoration: none; }
+      .lang-switch a[aria-current] { background: var(--surface); color: var(--text); }
+
+      ol, ul { padding-left: 22px; margin: 0 0 12px; }
+      li { margin-bottom: 6px; }
+      .box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px; margin: 12px 0 16px; }
+      code { font: 0.95em ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="lang-switch" role="navigation" aria-label="Language / Sprache"><a href="/delete-account" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/de/konto-loeschen" hreflang="de" lang="de" data-lang="de">DE</a></div>
+      <h1>Delete your FocusLink account</h1>
+      <p class="updated">How to delete your account and the data that belongs to it.</p>
+
+      <h2>Option 1 — in the app (immediate)</h2>
+      <ol>
+        <li>Open FocusLink and go to <strong>Profile</strong>.</li>
+        <li>Scroll to <strong>Danger Zone</strong> and tap <strong>Delete account</strong>.</li>
+        <li>Confirm by typing <code>DELETE</code>.</li>
+      </ol>
+      <p>Your account and all of its cloud data are deleted right away, on every device, and this device is reset.
+        Want a copy first? Use <strong>Profile → Export Focus Data</strong> before deleting.</p>
+
+      <h2>Option 2 — by email (without the app)</h2>
+      <p>No longer have the app? Send a deletion request to
+        <a href="mailto:support@focuslink.app?subject=Delete%20my%20FocusLink%20account">support@focuslink.app</a>.</p>
+      <div class="box">
+        To help us find your account, please include <strong>one</strong> of these:
+        <ul>
+          <li>the email address of the Google or Apple account you signed in with (ideally, write from that address), or</li>
+          <li>your FocusLink ID (in the app: Buddies → Add buddy → <em>Your FocusLink ID</em>).</li>
+        </ul>
+        We may ask you to confirm the request before deleting.
+      </div>
+      <p>We delete the account within <strong>30 days</strong> of receiving a confirmed request and reply when it's done.</p>
+
+      <h2>What is deleted</h2>
+      <ul>
+        <li>Your account, sign-in links (Google / Apple) and display name</li>
+        <li>Your progress: streaks, focus points, achievements, themes and rings you unlocked</li>
+        <li>Your session history and statistics</li>
+        <li>Buddy connections, buddy requests, pings, shared sessions and group sessions you host</li>
+        <li>Push notification tokens for your devices</li>
+      </ul>
+
+      <h2>What may be kept</h2>
+      <ul>
+        <li>Data can remain in encrypted backups for a short time until they are overwritten in the normal backup cycle.</li>
+        <li>Records we are legally required to keep. Tip purchases are handled by Apple and Google; their receipts are kept by them under their own policies.</li>
+        <li>Emails you sent us, only as long as needed to handle your request.</li>
+      </ul>
+      <p>Don't want to delete everything? <strong>Profile → Danger Zone → Erase Focus Data</strong> clears your progress but keeps the account.
+        See the <a href="/privacy">Privacy Policy</a> for details.</p>
+
+      <footer>FocusLink · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a> · <a href="/imprint">Imprint</a></footer>
+    </main>
+  <script>
+    (function () {
+      try {
+        if (!localStorage.getItem('fl-lang') && (navigator.languages || [navigator.language]).some(function (l) { return /^de\b/i.test(l); }))
+          location.replace('/de/konto-loeschen' + location.hash);
+      } catch (e) {}
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('.lang-switch a');
+        if (a) try { localStorage.setItem('fl-lang', a.getAttribute('data-lang')); } catch (err) {}
+      });
+    })();
+  </script>
+  </body>
+</html>
