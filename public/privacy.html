@@ -60,7 +60,7 @@
     <main>
       <div class="lang-switch" role="navigation" aria-label="Language / Sprache"><a href="/privacy" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/de/privacy" hreflang="de" lang="de" data-lang="de">DE</a></div>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 10 November 2026</p>
+      <p class="updated">Last updated: 1 December 2026</p>
 
       <p>FocusLink ("the app") is operated by Martin Lutaaya, Berlin, Germany ("we", "us"), who is the
         controller responsible for your data.<br>
@@ -75,8 +75,7 @@
       <h2>What We Store</h2>
       <p>
         <strong>On your device only, while using FocusLink offline:</strong> your focus sessions, streaks, credits, achievements,
-        themes, personal session tags and in-app settings. The Live Activity (your timer on the Lock Screen and in the
-        Dynamic Island) and the "return to the app" warning are created on your device and are not sent to us.</p>
+        themes, personal session tags and in-app settings. On iPhone, the Live Activity (your timer on the Lock Screen and in the Dynamic Island) and the "return to the app" warning are created on your device and are not sent to us. On Android, the app checks on your device whether the screen is on or locked and whether you switched to another app, only to detect leaving a session; this is never sent to us.</p>
       <p><strong>In the cloud, only when you enable Cloud Sync or use Buddies:</strong></p>
 
       <div class="table-wrap">
@@ -143,14 +142,12 @@
 
       <p>
         If you contact us through "Report a problem" or "Send feedback", we receive your email address, your message and the 
-        details pre-filled in it (app version, iOS version and your FocusLink ID). We use them only to answer you and fix problems.
+        details pre-filled in it (app version, iOS or Android version and your FocusLink ID). We use them only to answer you and fix problems.
       </p>
 
       <h2>Tips (in-app purchases)</h2>
       <p>
-        Tips are optional and processed entirely by Apple through the App Store. We do not receive your payment details,
-        name or Apple Account. The app only learns which tip was bought, so it can unlock the supporter theme; that unlock
-        is stored with your other unlocks as described above. Refunds are handled by Apple under its own terms.
+        Tips are optional and processed entirely by Apple through the App Store (iPhone, iPad) or by Google through Google Play Billing (Android). We do not receive your payment details, your name or your Apple or Google account. The app only learns which tip was bought, so it can unlock the supporter theme; that unlock is stored with your other unlocks as described above. Refunds are handled by Apple or Google under their own terms.
       </p>
 
       <h2>Notifications</h2>
@@ -158,7 +155,7 @@
         FocusLink asks for permission to send notifications only after you connect with a buddy or finish your first session,
         and explains why first. If you allow them, we send buddy pings and session invites (with the sender's name and the
         session length) as push notifications, and the app shows a local warning on your device when you leave during a
-        session. You can turn notifications off at any time in iOS Settings.
+        session. You can turn notifications off at any time in your device settings (iOS: Settings → FocusLink → Notifications; Android: Settings → Apps → FocusLink → Notifications).
       </p>
 
       <p>
@@ -189,13 +186,21 @@
         </li>
         <li>
           <strong>Expo (650 Industries, Inc., USA)</strong> - delivers push notifications. If you allow notifications, your push
-          token and the notification text (for example "Matti invited you to focus") pass through Expo's push service to
-          Apple's push service.
+          token and the notification text (for example "Matti invited you to focus") pass through Expo's push service to Apple's push service (iPhone, iPad) or to Firebase Cloud Messaging (Android).
         </li>
         <li>
           <strong>Google</strong> - only if you choose “Sign in with Google”. Google provides the authentication service and 
           processes information according to Google’s own privacy policy. FocusLink receives the information necessary to associate 
           your Google sign-in with your FocusLink account.
+        </li>
+        <li>
+          <strong>Google Firebase Cloud Messaging (Google Ireland Ltd. / Google LLC)</strong> - on Android only, delivers push
+          notifications to your device. It processes your device's push token and the notification text. We use no other
+          Firebase services (no Analytics, no Crashlytics).
+        </li>
+        <li>
+          <strong>Google Play</strong> - on Android, FocusLink is distributed through Google Play, and tips are processed by
+          Google Play Billing, under Google's own terms and privacy policy.
         </li>
         <li><strong>Apple</strong> - if you choose “Sign in with Apple”, Apple provides the authentication service under its own 
           privacy policy; FocusLink requests only your email address (or a private relay address), not your name. FocusLink is
@@ -205,7 +210,7 @@
 
       <h2>International Transfers</h2>
       <p>
-        Our Supabase project is hosted in the EU. Push notifications are delivered through Expo in the USA, and some
+        Our Supabase project is hosted in the EU. Push notifications are delivered through Expo in the USA and, on Android, through Google Firebase Cloud Messaging, and some
         processing by Supabase or its subprocessors may take place outside the EU. Where applicable, such transfers are subject to appropriate data-protection
         safeguards required by applicable law.
       </p>
@@ -220,8 +225,7 @@
         6(1)(f) GDPR based on our legitimate interest in operating and securing the service.
       </p>
       <p>
-        Push notifications are sent only if you have allowed them in iOS (your consent, Article 6(1)(a) GDPR), which you can
-        withdraw at any time in iOS Settings. We do not process your data for marketing or advertising purposes.
+        Push notifications are sent only if you have allowed them on your device (your consent, Article 6(1)(a) GDPR), which you can withdraw at any time in your device settings. We do not process your data for marketing or advertising purposes.
       </p>
 
       <h2 id="retention">Retention</h2>
@@ -258,18 +262,17 @@
         <li><strong>Turn off Sync</strong>: Profile → Cloud Sync → Turn off sync. Session updates stay local and cloud data is 
           not updated while sync is off. Your account and Buddies keep working.
         </li>
-        <li><strong>Disconnect this phone</strong>: Profile → Cloud Sync → Disconnect this phone (accounts linked to Apple or 
-          Google). This phone leaves your account and stops syncing; its data stays on the phone.
+        <li><strong>Disconnect this device</strong>: Profile → Cloud Sync → Disconnect this device (accounts linked to Apple or Google). This device leaves your account and stops syncing; its data stays on the device.
         </li>
         <li><strong>Display name</strong>: Profile → tap your name to change or remove it.</li>
         <li><strong>Hide a buddy</strong>: Buddies → long-press a buddy → Hide. Unhide from the Hidden section.</li>
-        <li><strong>Notifications</strong>: iOS Settings → FocusLink → Notifications.</li>
+        <li><strong>Notifications</strong>: iOS: Settings → FocusLink → Notifications. Android: Settings → Apps → FocusLink → Notifications.</li>
         <li><strong>Erase Focus Data</strong>: Profile → Danger Zone (hold for 5 seconds). Erases your streaks, credits, sessions, 
-          achievements and in-app settings on this phone and in the cloud. Your account itself remains.
+          achievements and in-app settings on this device and in the cloud. Your account itself remains.
         </li>
         <li><strong>Delete Account</strong>: Profile → Danger Zone → Delete account (confirm by typing DELETE). Permanently 
           deletes your account and all its cloud data — progress, session history, buddy connections, shared sessions and 
-          groups you host — on every device, and resets this phone.
+          groups you host — on every device, and resets this device. You can also request deletion without the app — see <a href="/delete-account">Delete your account</a>.
         </li>
       </ul>
       <p>
